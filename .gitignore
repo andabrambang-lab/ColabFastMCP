@@ -1,0 +1,27 @@
+# Jupyter / Google Colab
+.ipynb_checkpoints/
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# File sensitif (SSH keys & environment variables)
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+.env
+.env.*
+
+# Runtime / generated files (hapus baris di bawah jika ingin meng-commit server.py terpisah)
+server.py
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
