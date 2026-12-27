@@ -22,8 +22,6 @@ Repositori ini menyediakan notebook Google Colab untuk menjalankan **FastMCP Ser
 
 ## Praktik Terbaik bagi Pengguna
 
-* **Hentikan runtime segera setelah selesai** (*Runtime → Disconnect and delete runtime*) agar tunnel dan layanan langsung dimatikan.
-
 * Pastikan output sel dibersihkan (*Clear all outputs*) sebelum menyimpan atau melakukan commit ulang file `.ipynb` ke GitHub.
 
 * Untuk penggunaan di luar eksperimen pribadi, tambahkan autentikasi token pada `FastMCP` sesuai dokumentasi versi `fastmcp` yang terpasang.
